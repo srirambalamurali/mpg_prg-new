@@ -1,0 +1,119 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+
+# Translations
+*.mo
+*.pot
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# dotenv
+.env
+.env.*.local
+
+# logs
+logs/
+*.log
+
+# Database
+*.sqlite3
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+final_pipeline.pkl
+backend/model/final_pipeline.pkl
+
+# Dataset
+auto-mpg.csv
+backend/model/auto-mpg.csv
+
+# frontend build / node modules
+node_modules/
+dist/
+build/
+
+# static assets generated
+frontend/assets/
+
+# temporary files
+*.tmp
+*.temp
+
+# Coverage reports
+.coverage
+coverage.xml
+htmlcov/

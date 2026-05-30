@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Auto MPG AI Studio is a production-ready FastAPI and frontend dashboard for car fuel-efficiency prediction."
+    />
+    <title>Auto MPG AI Studio</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow--blue"></div>
+    <div class="page-glow page-glow--purple"></div>
+    <div class="page-glow page-glow--cyan"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Auto MPG AI Studio home">
+        <img src="/assets/brand-mark.svg" alt="" class="brand__mark" />
+        <span>
+          <strong>Auto MPG AI Studio</strong>
+          <small>FastAPI fuel-efficiency intelligence</small>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#predict">Predict</a>
+        <a href="#insights">Insights</a>
+      </nav>
+
+      <a class="topbar__cta" href="#predict">Run prediction</a>
+    </header>
+
+    <main id="home" class="shell">
+      <section class="hero glass-panel">
+        <div class="hero__content">
+          <p class="eyebrow">Production-ready AI dashboard</p>
+          <h1>Predict vehicle fuel efficiency with a polished SaaS-grade experience.</h1>
+          <p class="hero__copy">
+            A responsive FastAPI application powered by a real machine learning pipeline, designed with glassmorphism
+            surfaces, animated states, and a clean decision workflow for stakeholders.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button button--primary" href="#predict">Launch predictor</a>
+            <a class="button button--ghost" href="#features">Explore features</a>
+          </div>
+
+          <div class="hero__stats" id="insights">
+            <article>
+              <strong>8</strong>
+              <span>validated vehicle inputs</span>
+            </article>
+            <article>
+              <strong>1</strong>
+              <span>FastAPI inference endpoint</span>
+            </article>
+            <article>
+              <strong>100%</strong>
+              <span>responsive front-end layout</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__panel">
+          <div class="dashboard-card dashboard-card--orbital">
+            <div class="dashboard-card__header">
+              <span class="status-dot"></span>
+              Live model performance
+            </div>
+            <div class="dashboard-card__metric">
+              <strong>MPG Intelligence</strong>
+              <span>Production interface</span>
+            </div>
+            <div class="dashboard-card__chart">
+              <div class="chart-bar chart-bar--one"></div>
+              <div class="chart-bar chart-bar--two"></div>
+              <div class="chart-bar chart-bar--three"></div>
+              <div class="chart-bar chart-bar--four"></div>
+            </div>
+            <div class="dashboard-card__footnote">Adaptive confidence scoring with friendly risk feedback.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section-grid">
+        <article class="feature-card glass-panel reveal">
+          <div class="feature-card__icon feature-card__icon--a">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Zm0 7L2 14l10 5 10-5-10-5Zm0 7-6.8-3.4L2 16l10 5 10-5-3.2-1.4L12 16Z"/></svg>
+          </div>
+          <h2>Real ML endpoint</h2>
+          <p>FastAPI serves a trained pipeline and returns prediction, confidence, and risk metadata from one request.</p>
+        </article>
+
+        <article class="feature-card glass-panel reveal">
+          <div class="feature-card__icon feature-card__icon--b">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v4H7V3Zm-2 6h14v12H5V9Zm3 3v2h8v-2H8Zm0 4v2h6v-2H8Z"/></svg>
+          </div>
+          <h2>Executive dashboard feel</h2>
+          <p>Hero messaging, metric cards, and a result workspace mirror a polished internal SaaS product.</p>
+        </article>
+
+        <article class="feature-card glass-panel reveal">
+          <div class="feature-card__icon feature-card__icon--c">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 5v6.17l4.24 2.53-1.01 1.68L11 14.5V7Z"/></svg>
+          </div>
+          <h2>Fast feedback loop</h2>
+          <p>Loading states, validation, and subtle motion keep the interface responsive and reassuring.</p>
+        </article>
+      </section>
+
+      <section id="predict" class="predict-layout">
+        <article class="glass-panel predictor-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Prediction form</p>
+              <h2>Describe the vehicle</h2>
+            </div>
+            <span class="pill">API connected</span>
+          </div>
+
+          <form id="prediction-form" class="prediction-form" novalidate>
+            <div class="form-grid">
+              <label class="field--full">
+                <span>Car name</span>
+                <input name="car_name" type="text" maxlength="120" placeholder="toyota corolla" value="toyota corolla" required />
+              </label>
+              <label>
+                <span>Cylinders</span>
+                <input name="cylinders" type="number" min="1" max="16" step="1" value="4" required />
+              </label>
+              <label>
+                <span>Displacement</span>
+                <input name="displacement" type="number" min="0" max="1000" step="0.1" value="120" required />
+              </label>
+              <label>
+                <span>Horsepower</span>
+                <input name="horsepower" type="number" min="1" max="500" step="0.1" value="90" required />
+              </label>
+              <label>
+                <span>Weight</span>
+                <input name="weight" type="number" min="500" max="10000" step="0.1" value="2500" required />
+              </label>
+              <label>
+                <span>Acceleration</span>
+                <input name="acceleration" type="number" min="0" max="30" step="0.1" value="15" required />
+              </label>
+              <label>
+                <span>Model year</span>
+                <input name="model_year" type="number" min="48" max="82" step="1" value="76" required />
+              </label>
+              <label class="field--full">
+                <span>Origin</span>
+                <select name="origin" required>
+                  <option value="1">USA</option>
+                  <option value="2">Europe</option>
+                  <option value="3">Japan</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="quick-samples">
+              <button type="button" class="chip" data-sample="efficiency">Efficient hatchback</button>
+              <button type="button" class="chip" data-sample="balanced">Balanced sedan</button>
+              <button type="button" class="chip" data-sample="truck">Heavy-duty cruiser</button>
+            </div>
+
+            <button type="submit" class="button button--primary button--wide">
+              <span class="button__label">Generate prediction</span>
+              <span class="button__spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+        </article>
+
+        <aside class="glass-panel result-panel" aria-live="polite">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Prediction result</p>
+              <h2>Model output</h2>
+            </div>
+            <span class="pill pill--subtle" id="result-state">Waiting</span>
+          </div>
+
+          <div id="error-banner" class="alert hidden" role="alert"></div>
+
+          <div id="result-card" class="result-card hidden">
+            <div class="result-card__value">
+              <strong id="predicted-mpg">--</strong>
+              <span>estimated MPG</span>
+            </div>
+            <div class="result-card__meta">
+              <div>
+                <span>Confidence</span>
+                <strong id="confidence-label">--</strong>
+              </div>
+              <div>
+                <span>Risk level</span>
+                <strong id="risk-label">--</strong>
+              </div>
+            </div>
+            <p id="interpretation" class="result-card__copy"></p>
+            <div class="meter">
+              <div class="meter__labels">
+                <span>Confidence meter</span>
+                <strong id="confidence-value">0%</strong>
+              </div>
+              <div class="meter__bar">
+                <div id="confidence-fill" class="meter__fill"></div>
+              </div>
+            </div>
+            <div id="feature-profile" class="feature-profile"></div>
+          </div>
+
+          <div id="loading-state" class="loading-state hidden">
+            <div class="loading-state__spinner"></div>
+            <p>Analyzing the vehicle profile and preparing the estimate.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Auto MPG AI Studio</strong>
+        <p>FastAPI backend, responsive frontend, and a production-style machine learning experience.</p>
+      </div>
+      <span id="year"></span>
+    </footer>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>
